@@ -122,16 +122,28 @@ I am a first-year Ph.D. student at the Hong Kong University of Science and Techn
 </div>
 </div>
 
-<!-- # 📑 Preprints
+# 📑 Preprints
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2024</div><img src='{{ site.baseurl }}/images/mmgenbench.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='{{ site.baseurl }}/images/VideoCompress.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-<a href="https://arxiv.org/abs/2411.14062" style="font-size: 22px; color: #483D8B; text-decoration: none">**MMGenBench: Fully Automatically Evaluating LMMs from the Text-to-Image Generation Perspective**</a><br>
-<span style="font-size: 18px;">Hailang Huang, Yong Wang, Zixuan Huang, **Huaqiu Li**, Tongwen Huang, Xiangxiang Chu, Richong Zhang†</span><br>
-<span style="font-size: 18px;">[**Paper**](https://arxiv.org/abs/2411.14062)   [**Code**](https://github.com/lerogo/MMGenBench)</span>
+<a href="https://arxiv.org/pdf/2611.13620" style="font-size: 22px; color: #483D8B; text-decoration: none">**When to Start Denoising? Adaptive Denoising Entry for Generative Video Compression**</a><br>
+<span style="font-size: 18px;">**Zifu Zhang**, Yuqiao Li, Ding Ding, Shengxi Li†, Mai Xu, Daowen Li, Kai Li, Ying Chen†</span><br>
+<span style="font-size: 18px;">[**Paper**](https://arxiv.org/pdf/2611.13620)</span>
 
-<span style="font-size: 18px;">- We propose the MMGenBench-Pipeline, a straightforward and fully automated evaluation pipeline. This involves generating textual descriptions from input images, using these descriptions to create auxiliary images via text-to-image generative models, and then comparing the original and generated images.</span>
+<span style="font-size: 18px;">  We propose a novel adaptive diffusion entry method for generative video compression (ADE-GVC), the first timestep-aware generative video compression framework, featuring a lightweight predictor that estimates an adaptive denoising start point from the compressed latent. </span>
 
 </div>
-</div> -->
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='{{ site.baseurl }}/images/BCI.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<a href="https://arxiv.org/pdf/2611.35423" style="font-size: 22px; color: #483D8B; text-decoration: none">**Beyond Reconstruction: Probing Visual Semantics in fMRI through Editing**</a><br>
+<span style="font-size: 18px;">**Zifu Zhang**, Xun Zhang, Wei Xue, Yike Guo, Alessandro Bozzon, Pan Wang†</span><br>
+<span style="font-size: 18px;">[**Paper**](https://arxiv.org/pdf/2611.35423)</span>
+
+<span style="font-size: 18px;">  We conduct a systematic study of semantic editing in fMRI-derived representations across multiple visual decoding frameworks, examining the consistency of concept-associated interventions.</span>
+
+</div>
+</div>
